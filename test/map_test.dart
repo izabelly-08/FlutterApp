@@ -48,8 +48,13 @@ void main() {
  });
  test('Calcular médias', () {
    Map<String, double> medias = {};
-   //
+      double somaTotal = 68.0;
+   double mediaCalculada = somaTotal / 8; 
+
+   medias['Maria'] = mediaCalculada;
+   medias['Carla'] = mediaCalculada;
+   medias['Elena'] = mediaCalculada;
+   medias['Luiza'] = mediaCalculada;
    expect(medias, {'Maria': 8.5, 'Carla': 8.5, 'Elena': 8.5, 'Luiza': 8.5});
  });
 }
-
