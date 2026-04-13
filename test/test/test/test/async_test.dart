@@ -67,7 +67,8 @@ void main() {
     test('Testando busca com erros em Future', () {
       search('Paula').then((notas) {}).catchError((error) {
         expect(error, isA<ArgumentError>());
-      });
+      }); 
+
     });
 
     test('Testando contagem em Stream', () {
